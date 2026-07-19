@@ -1,0 +1,50 @@
+/* ============================================================
+   src/components/ui/SectionTitle.module.css
+   Scoped styles for the SectionTitle component.
+   ============================================================ */
+
+.wrapper {
+  margin-bottom: 56px;
+}
+
+.title {
+  font-size: clamp(1.75rem, 3.5vw, 2rem);
+  font-weight: 700;
+  color: var(--color-text);
+  margin-bottom: 12px;
+}
+
+.subtitle {
+  font-size: 1.0625rem;
+  color: var(--color-text-muted);
+  max-width: 560px;
+  line-height: 1.7;
+}
+
+/* Decorative accent line below the title */
+.underline {
+  display: block;
+  width: 48px;
+  height: 3px;
+  background: var(--color-primary);
+  border-radius: 2px;
+  margin-top: 16px;
+}
+
+/* --- Alignment variants ------------------------------------ */
+.center {
+  text-align: center;
+}
+
+.center .subtitle {
+  margin: 0 auto;
+}
+
+.center .underline {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.left {
+  text-align: left;
+}

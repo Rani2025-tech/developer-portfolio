@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Default title — overridden per-page by react-helmet-async -->
+    <title>Rani Nayak — Portfolio</title>
+
+    <!-- Default meta description — overridden per-page -->
+    <meta
+      name="description"
+      content="Rani Nayak — Computer Science Engineering student, frontend developer, and competitive programmer."
+    />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png"     href="/favicon.png" />
+
+    <!-- Preconnect to Google Fonts for faster font loading -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <!-- Open Graph defaults — overridden per-page by react-helmet-async -->
+    <meta property="og:type"        content="website" />
+    <meta property="og:site_name"   content="Rani Nayak Portfolio" />
+    <meta property="og:title"       content="Rani Nayak — Portfolio" />
+    <meta property="og:description" content="Computer Science Engineering student, frontend developer, and competitive programmer." />
+
+    <!-- Twitter Card defaults -->
+    <meta name="twitter:card"        content="summary_large_image" />
+    <meta name="twitter:title"       content="Rani Nayak — Portfolio" />
+    <meta name="twitter:description" content="Computer Science Engineering student, frontend developer, and competitive programmer." />
+
+    <!--
+      Inline script: apply the persisted theme BEFORE React renders.
+      This prevents a flash of the wrong theme on page load.
+      Must be synchronous (no defer/async) and placed in <head>.
+    -->
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem('portfolio-theme');
+          var theme  = stored === 'dark' || stored === 'light'
+            ? stored
+            : window.matchMedia('(prefers-color-scheme: dark)').matches
+              ? 'dark'
+              : 'light';
+          document.documentElement.setAttribute('data-theme', theme);
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <!-- Vite injects the compiled JS bundle here -->
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

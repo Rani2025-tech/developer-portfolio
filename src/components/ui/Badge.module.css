@@ -1,0 +1,64 @@
+/* ============================================================
+   src/components/ui/Badge.module.css
+   Scoped styles for the Badge component.
+   ============================================================ */
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 14px;
+  border-radius: 20px;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  line-height: 1;
+  white-space: nowrap;
+  transition: transform 0.15s ease;
+}
+
+.badge:hover {
+  transform: translateY(-1px);
+}
+
+/* --- Default (uses theme primary) -------------------------- */
+.default {
+  background-color: var(--color-primary-subtle);
+  color: var(--color-primary);
+  border: 1px solid var(--color-primary);
+}
+
+/* --- Technology-specific variants -------------------------- */
+.cpp {
+  background-color: #00599c;
+  color: #ffffff;
+  border: 1px solid #00599c;
+}
+
+.html {
+  background-color: #e34c26;
+  color: #ffffff;
+  border: 1px solid #e34c26;
+}
+
+.css {
+  background-color: #264de4;
+  color: #ffffff;
+  border: 1px solid #264de4;
+}
+
+.js {
+  background-color: #f7df1e;
+  color: #222222;
+  border: 1px solid #f7df1e;
+}
+
+.ts {
+  background-color: #3178c6;
+  color: #ffffff;
+  border: 1px solid #3178c6;
+}
+
+.python {
+  background-color: #3776ab;
+  color: #ffffff;
+  border: 1px solid #3776ab;
+}
