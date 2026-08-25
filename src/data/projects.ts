@@ -8,25 +8,26 @@ import type { Project } from '../types';
 
 export const PROJECTS: Project[] = [
   {
-    id: 'library-management-system',
-    title: 'Library Management System',
+    id: 'ai-nist-chatbot',
+    title: 'AI NIST Chatbot',
     description:
-      'A console-based Library Management System built in C++ using Object-Oriented Programming principles. Supports book inventory management, member registration, borrowing and returning books, and fine calculation.',
+      'A fully deployed AI-powered chatbot built for NIST University. Answers student queries about the college, courses, facilities, and campus life using a conversational interface.',
     features: [
-      'Add, search, and delete books from inventory',
-      'Member registration and management',
-      'Borrow and return books with due-date tracking',
-      'Automatic fine calculation for overdue returns',
-      'File-based data persistence using file I/O',
+      'Conversational AI interface for NIST-related queries',
+      'Answers questions about courses, facilities, and campus life',
+      'Fully deployed and live on Render',
+      'Clean and responsive chat UI',
+      'Fast response times with reliable uptime',
     ],
     techStack: [
-      { label: 'C++',  variant: 'cpp'     },
-      { label: 'OOP',  variant: 'default' },
-      { label: 'File I/O', variant: 'default' },
-      { label: 'STL',  variant: 'default' },
+      { label: 'Python',     variant: 'python'  },
+      { label: 'AI/ML',      variant: 'default' },
+      { label: 'Render',     variant: 'default' },
+      { label: 'Chatbot',    variant: 'default' },
     ],
-    githubUrl: 'https://github.com/', // TODO: Replace with actual repo URL
-    featured: false,
+    liveUrl: 'https://ai-chatbot-si7w.onrender.com/',
+    githubUrl: 'https://github.com/Rani2025-tech/Ai-chatbot',
+    featured: true,
   },
   {
     id: 'portfolio-website',
@@ -48,7 +49,7 @@ export const PROJECTS: Project[] = [
       { label: 'CSS Variables', variant: 'css'     },
     ],
     liveUrl: '/',
-    githubUrl: 'https://github.com/', // TODO: Replace with actual repo URL
+    githubUrl: 'https://github.com/Rani2025-tech/developer-portfolio',
     featured: true,
   },
 ];

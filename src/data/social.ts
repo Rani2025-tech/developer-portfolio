@@ -15,7 +15,7 @@ export const SOCIAL_LINKS: SocialLink[] = [
   },
   {
     label: 'GitHub',
-    url: 'https://github.com/', // TODO: Replace with actual GitHub profile URL
+    url: 'https://github.com/Rani2025-tech',
     iconType: 'lucide',
     lucideIcon: 'Github',
   },

@@ -7,7 +7,7 @@
 import type { Stat, GrowthItem, Platform } from '../types';
 
 export const STATS: Stat[] = [
-  { value: 150, suffix: '+', label: 'Problems Solved' },
+  { value: 200, suffix: '+', label: 'Problems Solved' },
   { value: 49, label: 'Easy Level'   },
   { value: 51, label: 'Medium Level' },
 ];

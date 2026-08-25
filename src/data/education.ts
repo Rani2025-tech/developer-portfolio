@@ -24,8 +24,9 @@ export const EDUCATION: EducationEntry[] = [
 ];
 
 export const ACHIEVEMENTS: Achievement[] = [
-  { text: 'Solved 90+ problems on competitive programming platforms' },
+  { text: 'Solved 200+ DSA questions across competitive programming platforms' },
   { text: 'Active on LeetCode, CodeChef, and HackerRank' },
+  { text: 'Prelims participant in ICPC AlgoQueen 2026' },
   { text: 'Developed multiple web development projects' },
   { text: 'Strong foundation in DSA and problem-solving' },
 ];
